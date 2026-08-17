@@ -1,0 +1,23 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library B assigned path=./input.
+NOTE: DATA b.train_dummy
+
+NOTE: Processing inline DATALINES (50 lines)
+
+NOTE: Read 50 rows from DATALINES.
+NOTE: Wrote b.train_dummy (50 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=b.train_dummy
+
+NOTE: PROC CONTENTS: OUT=OUT created with 14 variables
+NOTE: PROC CONTENTS completed: 50 observations, 14 variables
+NOTE: PROC SQL 
+
+NOTE: Macro variable NAME = age balance campaign contact_cellular contact_telephone duration education_secondary education_tertiary housing_no housing_yes job_management job_technician previous y
+NOTE: Macro variable LOOP =       14
+NOTE: PROC SQL statement used.
+age balance campaign contact_cellular contact_telephone duration education_secondary education_tertiary housing_no housing_yes job_management job_technician previous y
+NOTE: PROC STEPDISC data=b.train_dummy method=Backward
+

@@ -1,0 +1,81 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library B assigned path=./input.
+NOTE: DATA b.bankfull
+
+NOTE: Processing inline DATALINES (80 lines)
+
+NOTE: Read 80 rows from DATALINES.
+NOTE: Wrote b.bankfull (80 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=b.bankfull
+
+NOTE: Read 80 rows from b.bankfull.
+NOTE: Wrote b.bank_sort (80 rows, 17 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SURVEYSELECT data=b.bank_sort
+
+NOTE: PROC SURVEYSELECT completed.
+NOTE: DATA b.train b.test
+
+NOTE: Multi-output DATA step splits stream into: b.train b.test
+
+NOTE: Read 80 rows from echantillon.
+NOTE: Wrote b.train (57 rows, 19 columns).
+NOTE: Wrote b.test (23 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+WARNING: PROC LOGISTIC OUTPUT option 'l' is not recognized and will be ignored.
+WARNING: PROC LOGISTIC OUTPUT option 'u' is not recognized and will be ignored.
+NOTE: PROC LOGISTIC data=b.train
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: Output dataset estimated written with 57 observations.
+NOTE: OUTMODEL dataset score1 written.
+NOTE: SCORE output dataset b.score11 written with 57 observations.
+NOTE: OUTROC dataset b.roc1 written with 57 points.
+NOTE: ODS plot written: logistic_roc.spec.json
+NOTE: PROC LOGISTIC ODS Graphics generated.
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: DATA b.score1
+
+
+NOTE: Read 71 rows from score1.
+NOTE: Wrote b.score1 (71 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Matrice de confusion apprentissage Mod�le 1.
+NOTE: PROC FREQ
+NOTE: Output dataset Z has 2 observations and 4 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SQL 
+
+NOTE: Macro variable COUNT5 = 31
+NOTE: Macro variable COUNT6 = 26
+NOTE: PROC SQL statement used.
+31
+NOTE: PROC LOGISTIC data=Z
+
+NOTE: SCORE output dataset test1 written with 23 observations.
+NOTE: PROC LOGISTIC scored 1 SCORE statement(s) from INMODEL=score1 without refitting.
+NOTE: DATA b.test1
+
+
+NOTE: Read 23 rows from test1.
+NOTE: Wrote b.test1 (23 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Matrice de confusion test Mod�le 1.
+NOTE: PROC FREQ
+NOTE: Output dataset M has 2 observations and 4 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SQL 
+
+NOTE: Macro variable COUNT1 = 12
+NOTE: Macro variable COUNT2 = 11
+NOTE: PROC SQL statement used.
+12

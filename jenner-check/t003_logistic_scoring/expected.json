@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-17T09:10:00Z",
+  "_captured_run_id": "r_b12dbfd4c2c341e4a782d0fc70b7d040",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Wrote b.train (57 rows, 19 columns).",
+    "NOTE: OUTMODEL dataset score1 written.",
+    "NOTE: SCORE output dataset b.score11 written with 57 observations.",
+    "NOTE: PROC LOGISTIC scored 1 SCORE statement(s) from INMODEL=score1 without refitting.",
+    "NOTE: Output dataset M has 2 observations and 4 variables."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {
+    "parse_warnings": [
+      "PROC LOGISTIC OUTPUT option 'l' is not recognized and will be ignored.",
+      "PROC LOGISTIC OUTPUT option 'u' is not recognized and will be ignored."
+    ],
+    "runtime_warnings": []
+  }
+}

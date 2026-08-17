@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_logistic_scoring",
+  "source_file": "bank.sas",
+  "source_blob_sha": "2332f0d6eec6a5cdc99e327c492091a022a578ba",
+  "source_commit": "cc737d2174cb897776978c27f88741cc0cf54cda",
+  "notes": "Lines 80-227 of bank.sas: the core scoring pipeline (stratified split, PROC LOGISTIC backward-selection fit with CLASS effects, SCORE on the training and held-out sets, and the two confusion-matrix PROC FREQ + PROC SQL count extractions). Same external-LIBNAME substitution as t001/t002 with an 80-row inline sample; two mechanical adaptations were required beyond the data substitution: (1) the 'BACKWARD :' label prefix on the MODEL statement was dropped -- Jenner does not yet accept a label prefix on PROC LOGISTIC's MODEL statement even though it is documented SAS syntax (also accepted by Jenner's own GLMSELECT parser), so a regression test was filed upstream; (2) the confusion-matrix TABLE statements were repointed from y*i_y to the columns Jenner's SCORE OUT= dataset actually names (F_yes / F_1) -- Jenner names SCORE output columns after the event level rather than the documented response-variable convention (F_<response>/I_<response>), so a second regression test was filed upstream. The brittle 4-cell %LET extraction lines (assuming both predicted classes always appear) were trimmed since they are incidental bookkeeping, not the modeling logic."
+}

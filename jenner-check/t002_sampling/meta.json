@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_sampling",
+  "source_file": "bank.sas",
+  "source_blob_sha": "2332f0d6eec6a5cdc99e327c492091a022a578ba",
+  "source_commit": "cc737d2174cb897776978c27f88741cc0cf54cda",
+  "notes": "Lines 80-98 of bank.sas: PROC SORT + PROC SURVEYSELECT stratified 70/30 train/test split on the y outcome, followed by the multi-output DATA step and the two PROC FREQ balance checks. Same substitution as t001 (external LIBNAME replaced with an inline 20-row bank-marketing sample); SEED=435 keeps the split deterministic."
+}
