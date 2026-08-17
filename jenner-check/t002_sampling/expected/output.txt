@@ -1,0 +1,27 @@
+
+The SURVEYSELECT Procedure
+
+Selection Method     SRS
+Input Data Set       b.bank_sort
+Number of Obs Read   20
+Strata Variable      y
+Sample Size          15
+Sampling Weight      1.3333
+                                                       Base train
+
+                                                   The FREQ Procedure
+
+                                 Cumulative    Cumulative
+Y      Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+no             9     60.00            9        60.00
+yes            6     40.00           15       100.00
+                                                       Base test
+
+                                                   The FREQ Procedure
+
+                                 Cumulative    Cumulative
+Y      Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+no             3     60.00            3        60.00
+yes            2     40.00            5       100.00

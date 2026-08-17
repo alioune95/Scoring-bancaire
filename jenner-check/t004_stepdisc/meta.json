@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_stepdisc",
+  "source_file": "bank.sas",
+  "source_blob_sha": "2332f0d6eec6a5cdc99e327c492091a022a578ba",
+  "source_commit": "cc737d2174cb897776978c27f88741cc0cf54cda",
+  "notes": "Lines 264-294 of bank.sas: the discriminant-analysis setup -- PROC CONTENTS + PROC SQL SELECT INTO to harvest column names into a macro variable, followed by PROC STEPDISC backward variable selection on the dummy-coded predictors. b.train_dummy originally came from a one-hot-encoded export via the external LIBNAME; substituted with a 50-row inline sample using the exact dummy-column naming convention (contact_cellular, education_tertiary, housing_yes, job_management, ...) drawn from the author's own %LET all variable list, so the same macro-driven variable-extraction pattern and PROC STEPDISC selection run as written. STEPDISC selected job_management/job_technician/duration as significant, a real (if small-sample) result."
+}

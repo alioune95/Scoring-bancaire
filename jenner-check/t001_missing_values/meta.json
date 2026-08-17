@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_missing_values",
+  "source_file": "bank.sas",
+  "source_blob_sha": "2332f0d6eec6a5cdc99e327c492091a022a578ba",
+  "source_commit": "cc737d2174cb897776978c27f88741cc0cf54cda",
+  "notes": "Lines 52-62 of bank.sas: cmiss(of age--y) missing-value scan followed by PROC FREQ on the count. Original read b.test_dummy from a hardcoded Windows LIBNAME populated by PROC IMPORT off a CSV/XLSX not present in the repo; substituted a 20-row inline sample matching the UCI bank-marketing column layout (age..y) referenced by scoring.R. Result mirrors the author's own comment that there are no missing values."
+}

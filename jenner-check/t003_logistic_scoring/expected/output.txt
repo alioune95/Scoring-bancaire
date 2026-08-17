@@ -1,0 +1,335 @@
+
+The SURVEYSELECT Procedure
+
+Selection Method     SRS
+Input Data Set       b.bank_sort
+Number of Obs Read   80
+Strata Variable      y
+Sample Size          57
+Sampling Weight      1.4035
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   B.TRAIN         
+Response Variable          Y               
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        57
+Number of Observations Used        57
+
+            Response Profile            
+     Probability modeled is Y='yes'     
+
+Ordered Value  Y         Total Frequency
+-------------  --------  ---------------
+            1  no                     31
+            2  yes                    26
+
+                                                                                                                   Class Level Information                                                                                                                    
+
+                                                                                                                                    Design Variables
+Class      Value                                                                                                                                                                                                                                              
+---------  -------------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------
+CONTACT    cellular              1         0         0                                                                                                                                                                                                        
+           telephone             0         1         0                                                                                                                                                                                                        
+           unknown               0         0         1                                                                                                                                                                                                        
+DEFAULT    no                    1         0                                                                                                                                                                                                                  
+           yes                   0         1                                                                                                                                                                                                                  
+DAY        1                     1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+           10                    0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+           11                    0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+           12                    0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+           13                    0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+           15                    0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+           16                    0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+           17                    0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+           18                    0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+           19                    0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0
+           2                     0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0
+           20                    0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0
+           21                    0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0
+           23                    0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0
+           24                    0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0
+           25                    0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0
+           26                    0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0
+           27                    0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0
+           4                     0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0
+           5                     0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0
+           6                     0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0
+           8                     0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0
+           9                     0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1
+MONTH      apr                   1         0         0         0         0         0         0         0         0                                                                                                                                            
+           aug                   0         1         0         0         0         0         0         0         0                                                                                                                                            
+           feb                   0         0         1         0         0         0         0         0         0                                                                                                                                            
+           jan                   0         0         0         1         0         0         0         0         0                                                                                                                                            
+           jul                   0         0         0         0         1         0         0         0         0                                                                                                                                            
+           jun                   0         0         0         0         0         1         0         0         0                                                                                                                                            
+           mar                   0         0         0         0         0         0         1         0         0                                                                                                                                            
+           may                   0         0         0         0         0         0         0         1         0                                                                                                                                            
+           nov                   0         0         0         0         0         0         0         0         1                                                                                                                                            
+EDUCATION  primary               1         0         0         0                                                                                                                                                                                              
+           secondary             0         1         0         0                                                                                                                                                                                              
+           tertiary              0         0         1         0                                                                                                                                                                                              
+           unknown               0         0         0         1                                                                                                                                                                                              
+HOUSING    no                    1         0                                                                                                                                                                                                                  
+           yes                   0         1                                                                                                                                                                                                                  
+JOB        admin.                1         0         0         0         0         0         0         0         0         0         0         0                                                                                                              
+           blue-collar           0         1         0         0         0         0         0         0         0         0         0         0                                                                                                              
+           entrepreneur          0         0         1         0         0         0         0         0         0         0         0         0                                                                                                              
+           housemaid             0         0         0         1         0         0         0         0         0         0         0         0                                                                                                              
+           management            0         0         0         0         1         0         0         0         0         0         0         0                                                                                                              
+           retired               0         0         0         0         0         1         0         0         0         0         0         0                                                                                                              
+           self-employed         0         0         0         0         0         0         1         0         0         0         0         0                                                                                                              
+           services              0         0         0         0         0         0         0         1         0         0         0         0                                                                                                              
+           student               0         0         0         0         0         0         0         0         1         0         0         0                                                                                                              
+           technician            0         0         0         0         0         0         0         0         0         1         0         0                                                                                                              
+           unemployed            0         0         0         0         0         0         0         0         0         0         1         0                                                                                                              
+           unknown               0         0         0         0         0         0         0         0         0         0         0         1                                                                                                              
+LOAN       no                    1         0                                                                                                                                                                                                                  
+           yes                   0         1                                                                                                                                                                                                                  
+MARITAL    divorced              1         0         0                                                                                                                                                                                                        
+           married               0         1         0                                                                                                                                                                                                        
+           single                0         0         1                                                                                                                                                                                                        
+POUTCOME   failure               1         0         0         0                                                                                                                                                                                              
+           other                 0         1         0         0                                                                                                                                                                                              
+           success               0         0         1         0                                                                                                                                                                                              
+           unknown               0         0         0         1                                                                                                                                                                                              
+
+      Model Convergence Status      
+
+WARNING: The model did not converge.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC         154.376
+-2 Log L     32.376
+SC          279.002
+
+                            Analysis of Maximum Likelihood Estimates                             
+
+Parameter                       DF          Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  -------------  --------  ----------------  --------------  ---------------  ----------
+Intercept                        1            3.9620    9569935.4837           0.0000      1.0000
+AGE                              1           -0.0272     268647.5471           0.0000      1.0000
+BALANCE                          1           -0.0001               .           0.0000      1.0000
+CAMPAIGN                         1            0.1647    1511820.4744           0.0000      1.0000
+CONTACT    cellular              1           -3.2722   12911637.7851           0.0000      1.0000
+CONTACT    telephone             1           -1.7702    2636546.1079           0.0000      1.0000
+CONTACT    unknown               1            0.0000          0.0000                .           .
+DAY        1                     1           -1.1679   32922575.4525           0.0000      1.0000
+DAY        2                     1            3.1470               .           0.0000      1.0000
+DAY        4                     1      3879381.1017   51444648.9484           0.0057      0.9399
+DAY        5                     1  -1145121928.7212   19330843.2785        3509.1494      <.0001
+DAY        6                     1           -3.7113               .           0.0000      1.0000
+DAY        8                     1            8.4968   31636170.9584           0.0000      1.0000
+DAY        10                    1            8.1122   32500254.6845           0.0000      1.0000
+DAY        11                    1            1.3732   54766904.1678           0.0000      1.0000
+DAY        12                    1           -6.0399   34940651.8409           0.0000      1.0000
+DAY        13                    1            5.2775   30091089.9524           0.0000      1.0000
+DAY        15                    1            1.7605   18695610.1140           0.0000      1.0000
+DAY        16                    1            3.8554   17394498.7280           0.0000      1.0000
+DAY        17                    1            5.4004   39593769.7850           0.0000      1.0000
+DAY        18                    1           -2.3383               .           0.0000      1.0000
+DAY        19                    1   1080505799.2696   56005679.1753         372.2117      <.0001
+DAY        20                    1            0.6706    8955015.9534           0.0000      1.0000
+DAY        21                    1            1.2553   48211616.8702           0.0000      1.0000
+DAY        23                    1           19.4455   77624698.6429           0.0000      1.0000
+DAY        24                    1           -7.6866   12907825.2029           0.0000      1.0000
+DAY        25                    1            0.5003               .           0.0000      1.0000
+DAY        26                    1            0.4916    3668013.1648           0.0000      1.0000
+DAY        27                    1           11.6726   62897310.5869           0.0000      1.0000
+DAY        9                     1            0.0000          0.0000                .           .
+DEFAULT    no                    1           -2.9772    5538160.7495           0.0000      1.0000
+DEFAULT    yes                   1            0.0000          0.0000                .           .
+DURATION                         1            0.0096      38496.6307           0.0000      1.0000
+EDUCATION  primary               1            4.7759    8752401.0414           0.0000      1.0000
+EDUCATION  secondary             1            5.9465   31840983.1095           0.0000      1.0000
+EDUCATION  tertiary              1            5.1172   14915445.3715           0.0000      1.0000
+EDUCATION  unknown               1            0.0000          0.0000                .           .
+HOUSING    no                    1           -0.2753   14341492.1749           0.0000      1.0000
+HOUSING    yes                   1            0.0000          0.0000                .           .
+JOB        admin.                1           -1.4990               .           0.0000      1.0000
+JOB        blue-collar           1           -2.8623    3482994.1489           0.0000      1.0000
+JOB        entrepreneur          1            6.4030   33360211.2945           0.0000      1.0000
+JOB        housemaid             1           -3.4500   36449605.9045           0.0000      1.0000
+JOB        management            1          -16.5471   47994592.6499           0.0000      1.0000
+JOB        retired               1           -7.1396   10047458.7976           0.0000      1.0000
+JOB        self-employed         1           -5.3381    7748624.3976           0.0000      1.0000
+JOB        services              1           -7.1930   27165807.2275           0.0000      1.0000
+JOB        student               1           -6.0229    1569535.1535           0.0000      1.0000
+JOB        technician            1          -11.1434   57539892.3621           0.0000      1.0000
+JOB        unemployed            1           -6.0340   12801343.5496           0.0000      1.0000
+JOB        unknown               1            0.0000          0.0000                .           .
+LOAN       no                    1           -2.6025               .           0.0000      1.0000
+LOAN       yes                   1            0.0000          0.0000                .           .
+MARITAL    divorced              1            3.7535   14549189.3588           0.0000      1.0000
+MARITAL    married               1            1.0345   14935193.9042           0.0000      1.0000
+MARITAL    single                1            0.0000          0.0000                .           .
+MONTH      apr                   1            0.0140   10074509.7398           0.0000      1.0000
+MONTH      aug                   1            0.6386   22176539.6724           0.0000      1.0000
+MONTH      feb                   1           -9.4574   34282422.1310           0.0000      1.0000
+MONTH      jan                   1            0.9060   13091140.5146           0.0000      1.0000
+MONTH      jul                   1            4.8372   20792308.1010           0.0000      1.0000
+MONTH      jun                   1           -6.1751   14658060.1414           0.0000      1.0000
+MONTH      mar                   1            0.8014   19203752.1135           0.0000      1.0000
+MONTH      may                   1           -4.3514   26578008.2953           0.0000      1.0000
+MONTH      nov                   1            0.0000          0.0000                .           .
+PDAYS                            1           -0.0578     208018.8864           0.0000      1.0000
+POUTCOME   failure               1           -2.5211   12041121.1121           0.0000      1.0000
+POUTCOME   other                 1           -1.7282   12945762.6925           0.0000      1.0000
+POUTCOME   success               1           -3.9161               .           0.0000      1.0000
+POUTCOME   unknown               1            0.0000          0.0000                .           .
+PREVIOUS                         1            1.1686               .           0.0000      1.0000
+
+                           Odds Ratio Estimates                           
+
+                                                95% Wald Confidence Limits
+Effect                          Point Estimate                            
+------------------------------  --------------  ------------  ------------
+CONTACT cellular vs unknown              0.038        <0.001             .
+CONTACT telephone vs unknown             0.170        <0.001             .
+DAY 1 vs 9                               0.311        <0.001             .
+DAY 2 vs 9                              23.265             .             .
+DAY 4 vs 9                                   .        <0.001             .
+DAY 5 vs 9                              <0.001        <0.001        <0.001
+DAY 6 vs 9                               0.024             .             .
+DAY 8 vs 9                            >999.999        <0.001             .
+DAY 10 vs 9                           >999.999        <0.001             .
+DAY 11 vs 9                              3.948        <0.001             .
+DAY 12 vs 9                              0.002        <0.001             .
+DAY 13 vs 9                            195.885        <0.001             .
+DAY 15 vs 9                              5.815        <0.001             .
+DAY 16 vs 9                             47.247        <0.001             .
+DAY 17 vs 9                            221.493        <0.001             .
+DAY 18 vs 9                              0.096             .             .
+DAY 19 vs 9                                  .             .             .
+DAY 20 vs 9                              1.955        <0.001             .
+DAY 21 vs 9                              3.509        <0.001             .
+DAY 23 vs 9                           >999.999        <0.001             .
+DAY 24 vs 9                             <0.001        <0.001             .
+DAY 25 vs 9                              1.649             .             .
+DAY 26 vs 9                              1.635        <0.001             .
+DAY 27 vs 9                           >999.999        <0.001             .
+DEFAULT no vs yes                        0.051        <0.001             .
+EDUCATION primary vs unknown           118.616        <0.001             .
+EDUCATION secondary vs unknown         382.405        <0.001             .
+EDUCATION tertiary vs unknown          166.873        <0.001             .
+HOUSING no vs yes                        0.759        <0.001             .
+JOB admin. vs unknown                    0.223             .             .
+JOB blue-collar vs unknown               0.057        <0.001             .
+JOB entrepreneur vs unknown            603.634        <0.001             .
+JOB housemaid vs unknown                 0.032        <0.001             .
+JOB management vs unknown               <0.001        <0.001             .
+JOB retired vs unknown                  <0.001        <0.001             .
+JOB self-employed vs unknown             0.005        <0.001             .
+JOB services vs unknown                 <0.001        <0.001             .
+JOB student vs unknown                   0.002        <0.001             .
+JOB technician vs unknown               <0.001        <0.001             .
+JOB unemployed vs unknown                0.002        <0.001             .
+LOAN no vs yes                           0.074             .             .
+MARITAL divorced vs single              42.668        <0.001             .
+MARITAL married vs single                2.814        <0.001             .
+MONTH apr vs nov                         1.014        <0.001             .
+MONTH aug vs nov                         1.894        <0.001             .
+MONTH feb vs nov                        <0.001        <0.001             .
+MONTH jan vs nov                         2.474        <0.001             .
+MONTH jul vs nov                       126.116        <0.001             .
+MONTH jun vs nov                         0.002        <0.001             .
+MONTH mar vs nov                         2.229        <0.001             .
+MONTH may vs nov                         0.013        <0.001             .
+POUTCOME failure vs unknown              0.080        <0.001             .
+POUTCOME other vs unknown                0.178        <0.001             .
+POUTCOME success vs unknown              0.020             .             .
+AGE                                      0.973        <0.001             .
+BALANCE                                  1.000             .             .
+CAMPAIGN                                 1.179        <0.001             .
+DURATION                                 1.010        <0.001             .
+PDAYS                                    0.944        <0.001             .
+PREVIOUS                                 3.217             .             .
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      99.4  Somers' D     0.988
+Percent Discordant       0.6  Gamma         0.988
+Percent Tied             0.0  Tau-a         0.499
+Pairs                    806  c             0.994
+
+Variables Selected
+
+Variable 
+---------
+AGE      
+BALANCE  
+CAMPAIGN 
+CONTACT  
+DAY      
+DEFAULT  
+DURATION 
+EDUCATION
+HOUSING  
+JOB      
+LOAN     
+MARITAL  
+MONTH    
+PDAYS    
+POUTCOME 
+PREVIOUS 
+
+                                     Matrice de confusion apprentissage Mod�le 1
+
+                                                   The FREQ Procedure
+
+Table of Y by From: response level
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+Y   |       yes |      Total
+----+-----------+-----------
+no  |        31 |         31
+    |     54.39 |      54.39
+    |    100.00 |     100.00
+    |     54.39 |      54.39
+----+-----------+-----------
+yes |        26 |         26
+    |     45.61 |      45.61
+    |    100.00 |     100.00
+    |     45.61 |      45.61
+----+-----------+-----------
+Total |        57 |         57
+
+                                          Matrice de confusion test Mod�le 1
+
+                                                   The FREQ Procedure
+
+Table of Y by From: response level
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+Y   |         1 |      Total
+----+-----------+-----------
+no  |        12 |         12
+    |     52.17 |      52.17
+    |    100.00 |     100.00
+    |     52.17 |      52.17
+----+-----------+-----------
+yes |        11 |         11
+    |     47.83 |      47.83
+    |    100.00 |     100.00
+    |     47.83 |      47.83
+----+-----------+-----------
+Total |        23 |         23
+

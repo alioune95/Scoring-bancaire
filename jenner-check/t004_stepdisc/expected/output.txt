@@ -1,0 +1,86 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: b.train_dummy
+Observations:  50
+Variables:     14
+
+Variables (in alphabetical order):
+
+  #  Variable             Type    Len  Format  Label
+---  -------------------  ----  -----  ------  -----
+  1  age                   Num      8          
+  2  balance               Num      8          
+  3  campaign              Num      8          
+  4  contact_cellular      Num      8          
+  5  contact_telephone     Num      8          
+  6  duration              Num      8          
+  7  education_secondary   Num      8          
+  8  education_tertiary    Num      8          
+  9  housing_no            Num      8          
+ 10  housing_yes           Num      8          
+ 11  job_management        Num      8          
+ 12  job_technician        Num      8          
+ 13  previous              Num      8          
+ 14  y                    Char      3          
+
+-------------------------------------------------------------------------------
+
+
+                    The STEPDISC Procedure
+                       Method: Backward Elimination
+
+Class Level Information
+
+Class    Variable   Frequency   Weight   Proportion
+yes        yes              29      29.00     0.5800
+no         no               21      21.00     0.4200
+
+Step 1: Variable AGE Removed
+  Partial R-Square = 0.0000  F Value = 0.0000  Pr > F = 1.0000
+  Wilks' Lambda = 1.000000
+
+Step 2: Variable BALANCE Removed
+  Partial R-Square = 0.0000  F Value = 0.0000  Pr > F = 1.0000
+  Wilks' Lambda = 1.000000
+
+Step 3: Variable CAMPAIGN Removed
+  Partial R-Square = 0.0000  F Value = 0.0000  Pr > F = 1.0000
+  Wilks' Lambda = 1.000000
+
+Step 4: Variable CONTACT_CELLULAR Removed
+  Partial R-Square = 0.0000  F Value = 0.0000  Pr > F = 1.0000
+  Wilks' Lambda = 1.000000
+
+Step 5: Variable CONTACT_TELEPHONE Removed
+  Partial R-Square = 0.0000  F Value = 0.0000  Pr > F = 1.0000
+  Wilks' Lambda = 1.000000
+
+Step 6: Variable EDUCATION_SECONDARY Removed
+  Partial R-Square = 0.0000  F Value = 0.0000  Pr > F = 1.0000
+  Wilks' Lambda = 1.000000
+
+Step 7: Variable EDUCATION_TERTIARY Removed
+  Partial R-Square = 0.0000  F Value = 0.0000  Pr > F = 1.0000
+  Wilks' Lambda = 1.000000
+
+Step 8: Variable HOUSING_NO Removed
+  Partial R-Square = -1.5437  F Value = 0.0000  Pr > F = 1.0000
+  Wilks' Lambda = 0.393132
+
+Step 9: Variable PREVIOUS Removed
+  Partial R-Square = 0.0000  F Value = 0.0001  Pr > F = 0.9918
+  Wilks' Lambda = 0.393133
+
+Step 10: Variable HOUSING_YES Removed
+  Partial R-Square = 0.0001  F Value = 0.0032  Pr > F = 0.9551
+  Wilks' Lambda = 0.393161
+
+Stepwise Selection Summary
+
+Number of Variables Selected: 3
+Selected Variables: JOB_MANAGEMENT JOB_TECHNICIAN DURATION
+
+Observations: 50  Variables Considered: 13
+Class Levels: yes no
